@@ -1,6 +1,6 @@
 # Grand Banana
 ## About
-This repository is for our branching and merge conflict activity.
+This course is about Computer Science 3: Using Github, we are from 9-Potassium, and our instructor is Sir Kyle M. Enorio
 ## Members
 | Name | Role | GitHub Username |
 | --- | --- | --- |
