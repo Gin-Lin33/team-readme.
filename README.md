@@ -1,2 +1,5 @@
-# team-readme.
-CS FA4 Q2
+# Grand Banana
+## About
+This repository is for our branching and merge conflict activity.
+## Contact
+Ask us questions through the Issues tab.
