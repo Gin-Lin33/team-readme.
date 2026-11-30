@@ -1,6 +1,6 @@
 # Grand Banana
 ## About
-This repository is for our branching and merge conflict activity.
+We are Gincarl Samuel Victor B. Linacero and Abdurrauf A. Usman creating this program for our second quarter's FA4 as grade 9 students.
 ## Members
 | Name | Role | GitHub Username |
 | --- | --- | --- |
