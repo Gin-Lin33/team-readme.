@@ -7,6 +7,10 @@ This course is about Computer Science 3: Using Github. We are from 9-Potassium, 
 | --- | --- | --- |
 | Gincarl Samuel Victor B. Linacero | Developer A | [Gin-Lin33](https://github.com/Gin-Lin33) |
 | Abdurrauf A. Usman | Developer B | [aausman30-bit](https://github.com/aausman30-bit) |
+## Tools We Use with a bulleted list of at least 3 tools or apps
+- VS Code
+- github
+- gmail
 ## Meeting Schedule
 | Day | Time | 
 | --- | --- |
