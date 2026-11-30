@@ -1,6 +1,7 @@
 # Grand Banana
 ## About
 We are Gincarl Samuel Victor B. Linacero and Abdurrauf A. Usman creating this program for our second quarter's FA4 as grade 9 students.
+This course is about Computer Science 3: Using Github. We are from 9-Potassium, and our instructor is Sir Kyle M. Enorio.
 ## Members
 | Name | Role | GitHub Username |
 | --- | --- | --- |
