@@ -7,6 +7,13 @@ This course is about Computer Science 3: Using Github. We are from 9-Potassium, 
 | --- | --- | --- |
 | Gincarl Samuel Victor B. Linacero | Developer A | [Gin-Lin33](https://github.com/Gin-Lin33) |
 | Abdurrauf A. Usman | Developer B | [aausman30-bit](https://github.com/aausman30-bit) |
+## Meeting Schedule
+| Day | Time | 
+| --- | --- |
+| Monday | 4:30 PM – 5:00 PM |
+| Wednesday | 4:30 PM – 5:00 PM |
+| Friday | 4:30 PM – 5:00 PM |
+| Sunday | 7:00 PM – 7:30 PM | 
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
