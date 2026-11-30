@@ -11,6 +11,13 @@ This course is about Computer Science 3: Using Github. We are from 9-Potassium, 
 - VS Code
 - github
 - gmail
+## Meeting Schedule
+| Day | Time | 
+| --- | --- |
+| Monday | 4:30 PM – 5:00 PM |
+| Wednesday | 4:30 PM – 5:00 PM |
+| Friday | 4:30 PM – 5:00 PM |
+| Sunday | 7:00 PM – 7:30 PM | 
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
